@@ -10,7 +10,7 @@ A browser-based sentiment analysis dashboard with a Python FastAPI backend and a
 - `firebase-applet-config.json` — Firebase browser config for sign-in support
 
 ## Requirements
-
+ 
 - Node.js 20.19+ or 22.12+
 - npm 10+
 - Python 3.11+

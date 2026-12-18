@@ -1,4 +1,4 @@
-# Sentiment Analysis System
+ # Sentiment Analysis System
 
 A browser-based sentiment analysis dashboard with a Python FastAPI backend and a React/Vite frontend. The project supports file upload, NLP sentiment classification, dataset analytics, and a live review testing workflow.
 
